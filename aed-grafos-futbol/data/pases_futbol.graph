@@ -1,0 +1,44 @@
+11 32
+0 Portero
+1 Lateral_Izq
+2 Central_Izq
+3 Central_Der
+4 Lateral_Der
+5 Pivote
+6 Interior_Izq
+7 Interior_Der
+8 Extremo_Izq
+9 Extremo_Der
+10 Delantero
+0 2 14
+0 3 12
+2 1 12
+2 3 18
+2 5 16
+3 4 12
+3 5 13
+3 2 19
+1 6 7
+1 8 4
+1 2 8
+4 7 10
+4 9 9
+4 3 14
+5 2 9
+5 3 9
+5 6 25
+5 7 25
+6 5 12
+6 7 15
+6 8 14
+6 10 5
+7 5 16
+7 6 18
+7 9 16
+7 10 7
+8 6 10
+8 10 2
+9 7 8
+9 10 6
+10 6 5
+10 7 4
